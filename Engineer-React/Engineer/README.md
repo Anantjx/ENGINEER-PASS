@@ -1,0 +1,1 @@
+Open index.html and press Play with Music. Scroll to scrub silently. The top switch changes theme. Edit App.jsx and style.css, then run npm install and npm run build to regenerate index.html. The soundtrack is mix.wav. Avatar is illustrative.

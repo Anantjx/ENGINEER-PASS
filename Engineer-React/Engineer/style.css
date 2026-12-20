@@ -1,0 +1,66 @@
+@font-face{font-family:Manrope;src:url(font.woff2)}
+*{box-sizing:border-box;margin:0}
+html{scrollbar-width:none}
+body{height:320vh;background:#101113;font-family:Manrope,sans-serif}
+main{--lime:#c0fa42;--ink:#f7f8f6;--muted:#c0c3c6;--paper:#1c1e21;--rule:#ffffff30;--accent:var(--lime);position:fixed;inset:0;overflow:hidden;color:var(--ink);background-color:#101113;transition:background-color .45s}
+main:before{content:'';position:absolute;inset:0;background:radial-gradient(var(--rule) .8px,transparent 1px) center/18px 18px;mask-image:radial-gradient(ellipse,#000,transparent 74%)}
+.light{--ink:#111215;--paper:#fafafa;--rule:#0002;--muted:#51545a;--accent:#487000;background-color:white}
+.stage{position:absolute;left:50%;top:50%;width:440px;height:846px}
+article{position:absolute;top:118px;width:440px;height:652px;border-radius:28px;overflow:hidden;background:var(--paper);border:1px solid var(--rule);box-shadow:0 24px 60px #0003,inset 0 1px 2px #fff3;transform-origin:50% 25px;transition:background-color .45s}
+.hole{position:absolute;width:86px;height:12px;border-radius:9px;left:176px;top:18px;background:#0a0a0a;box-shadow:0 1px #fff5}
+header,footer,aside,.skills div{display:flex;align-items:center}
+header,footer,aside{justify-content:space-between}
+header{height:58px;padding:0 22px}
+header b{font-size:29px;font-weight:800;letter-spacing:-2px}
+b span,h2 span,em{color:var(--accent)}
+small,aside,em,aside button{font:700 12px monospace;letter-spacing:1px}
+small{font-size:10px}
+.photo{position:relative;margin:0 12px;height:309px;border-radius:15px;overflow:hidden;background:radial-gradient(#ffffff25 1px,transparent 1.3px) 0 0/8px 8px,linear-gradient(125deg,#383c40,#111214)}
+h1{font-size:83px;font-weight:800;letter-spacing:-6px;color:var(--lime);text-align:center;line-height:1.13;transform:scaleX(1.015)}
+.photo>*{position:absolute}
+h1{width:100%}
+.ace{width:140px}
+.avatar{width:326px;left:55px;top:46px;filter:drop-shadow(3px 4px 8px #0005)}
+.tape{bottom:29px;left:9px;font-size:21px;letter-spacing:-1px;font-weight:800;background:var(--lime);color:#101113;padding:5px 16px;clip-path:polygon(0 0,100% 0,97% 21%,100% 34%,97% 57%,100% 80%,98% 100%,0 100%,2% 72%,0 50%,3% 30%)}
+.star{right:11px;bottom:15px;width:108px;height:108px;display:grid;place-items:center;isolation:isolate;color:#121315;font:900 13px Manrope;letter-spacing:-.7px;filter:drop-shadow(0 3px 4px #0007)}
+.star i{position:absolute;inset:0;z-index:-1;background:conic-gradient(#888,#fff,#a2a3a8,#fff,#777,#fff,#bbb,#fff,#888);clip-path:polygon(50% 0,61% 16%,78% 6%,79% 26%,99% 25%,89% 43%,100% 54%,84% 64%,94% 82%,73% 80%,70% 100%,52% 87%,37% 100%,31% 82%,10% 87%,17% 67%,0 56%,13% 43%,2% 26%,23% 26%,23% 5%,40% 17%)}
+section{padding:9px 23px}
+h2{font-size:55px;font-weight:800;letter-spacing:-3.7px;line-height:1.18}
+p{font-size:19px;color:var(--muted);letter-spacing:-.6px}
+.skills{margin:17px 0 0;display:grid;grid-template-columns:52% 48%;gap:16px 0;padding:17px 0;border-block:1px solid var(--rule);font-size:15px;letter-spacing:-.55px;font-weight:700}
+em{margin-right:7px;letter-spacing:0}
+footer{height:64px;font-size:19px;letter-spacing:-.8px}
+.barcode{width:135px;height:32px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 5px,currentColor 5px 6px,transparent 6px 9px,currentColor 9px 13px,transparent 13px 15px,currentColor 15px 16px,transparent 16px 18px)}
+.strap{position:absolute;width:103px;bottom:746px;height:150vh;left:168px;background:repeating-linear-gradient(45deg,#0001 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,#fff3 0 1px,transparent 1px 3px),var(--lime);box-shadow:inset 3px 0 6px #0003,inset -3px 0 6px #0003}
+.strap:before{content:'';position:absolute;inset:0 6px;border-inline:1px dashed #263a1259}
+.metal,.metal:after{position:absolute;background:linear-gradient(95deg,#555,#f4f4f4 12%,#999 36%,#fff 63%,#555);box-shadow:0 3px 6px #0006;border-radius:5px}
+.metal{bottom:-5px;height:15px;width:109px;left:-3px}
+.metal:after{content:'';top:14px;left:39px;width:31px;height:42px}
+button{cursor:pointer;border:none;color:inherit;background:none}
+.strap button{position:absolute;left:12px;bottom:27px;width:79px;height:42px;display:flex;align-items:center;justify-content:space-around;border-radius:27px;background:#161719;color:white;box-shadow:0 2px 7px #0004}
+.strap button:before{content:'';position:absolute;left:4px;width:34px;height:34px;border-radius:50%;background:white;transition:transform .35s}
+.light button:before{transform:translateX(37px)}
+svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.8;z-index:1}
+main:not(.light) svg:first-child,.light svg:last-child{color:#111}
+aside{position:absolute;top:784px;width:100%;height:50px;color:var(--muted);padding:0 10px}
+aside button{padding:15px 0;color:var(--ink)}
+.line{height:3px;background:var(--rule);width:53%}
+.line i{display:block;height:100%;background:var(--accent)}
+.role{display:flex;align-items:center;font:800 21px Manrope;letter-spacing:-.7px;margin:2px 0 3px}
+.role b{background:var(--lime);padding:4px 6px;border-radius:6px;color:#141414;font:bold 15px monospace;margin-right:8px}
+.role span{color:var(--accent);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+h2{font-size:49px}
+p{font-size:16px}
+.skills{margin-top:11px;padding:13px 0;gap:12px 0}
+footer{height:56px}
+.halo{width:242px;height:242px;left:99px;top:83px;border:2px solid #c0fa4288;border-radius:50%;box-shadow:0 0 32px #c0fa4280,inset 0 0 50px #c0fa4244}
+.avatar{filter:drop-shadow(-3px 0 0 #c0fa42) drop-shadow(2px 0 0 #c0fa42) drop-shadow(0 0 9px #c0fa4244)}
+.spark{left:52%;top:51%;background:#c0fa42;width:17px;height:3px;box-shadow:0 0 6px #c0fa42}
+.shine{width:25%;height:100%;background:linear-gradient(90deg,transparent,#ffffff55,transparent);transform:skewX(-19deg)}
+aside{top:780px}
+aside button{font-size:14px}
+.music{background:var(--lime);color:#121313;padding:12px 17px;border-radius:25px;min-width:204px}
+.line{width:29%}
+.hint{position:absolute;top:833px;width:100%;text-align:center;color:var(--muted);font:11px monospace;letter-spacing:2px}
+@media(prefers-reduced-motion:reduce){.role span{animation:none}}
